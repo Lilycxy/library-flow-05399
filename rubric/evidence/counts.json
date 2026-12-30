@@ -1,0 +1,11 @@
+{
+  "matrixCells": 144,
+  "layoutCount": 44,
+  "nodes": 528,
+  "channels": 814,
+  "comparisons": 19493,
+  "maxAbsError": 2.9103830456733704e-11,
+  "reversal": true,
+  "monthChange": true,
+  "empty": true
+}

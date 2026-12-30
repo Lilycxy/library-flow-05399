@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="358" height="520" viewBox="0 0 358 520" font-family="Arial,Microsoft YaHei,PingFang SC,sans-serif">
+<rect width="358" height="520" fill="#faf9f4"/>
+<text x="0" y="19" text-anchor="start" font-size="13" fill="#526663" font-weight="700">借出馆</text>
+<text x="358" y="19" text-anchor="end" font-size="13" fill="#526663" font-weight="700">归还馆</text>
+<path d="M65 14H293m-6 -4 6 4-6 4" fill="none" stroke="#a7b5ac" stroke-width="1.2"/>
+<path d="M65 48 C163.04 48 194.96 48 293 48 L293 91.85987 C194.96 91.85987 163.04 91.85987 65 91.85987 Z" fill="#0B7168" fill-opacity="0.54" stroke="#faf9f4" stroke-width="0.85"/>
+<path d="M65 91.85987 C163.04 91.85987 194.96 160.84713 293 160.84713 L293 176.61146 C194.96 176.61146 163.04 107.6242 65 107.6242 Z" fill="#0B7168" fill-opacity="0.54" stroke="#faf9f4" stroke-width="0.85"/>
+<path d="M65 107.6242 C163.04 107.6242 194.96 347.79618 293 347.79618 L293 359.1465 C194.96 359.1465 163.04 118.97452 65 118.97452 Z" fill="#0B7168" fill-opacity="0.54" stroke="#faf9f4" stroke-width="0.85"/>
+<path d="M65 146.97452 C163.04 146.97452 194.96 176.61146 293 176.61146 L293 196.29936 C194.96 196.29936 163.04 166.66242 65 166.66242 Z" fill="#4468BF" fill-opacity="0.54" stroke="#faf9f4" stroke-width="0.85"/>
+<path d="M65 166.66242 C163.04 166.66242 194.96 259.96178 293 259.96178 L293 297.02548 C194.96 297.02548 163.04 203.72611 65 203.72611 Z" fill="#4468BF" fill-opacity="0.54" stroke="#faf9f4" stroke-width="0.85"/>
+<path d="M65 203.72611 C163.04 203.72611 194.96 359.1465 293 359.1465 L293 365.45223 C194.96 365.45223 163.04 210.03185 65 210.03185 Z" fill="#4468BF" fill-opacity="0.54" stroke="#faf9f4" stroke-width="0.85"/>
+<path d="M65 210.03185 C163.04 210.03185 194.96 425.5414 293 425.5414 L293 430.23567 C194.96 430.23567 163.04 214.72611 65 214.72611 Z" fill="#4468BF" fill-opacity="0.54" stroke="#faf9f4" stroke-width="0.85"/>
+<path d="M65 242.72611 C163.04 242.72611 194.96 91.85987 293 91.85987 L293 98.30573 C194.96 98.30573 163.04 249.17197 65 249.17197 Z" fill="#DE6842" fill-opacity="0.54" stroke="#faf9f4" stroke-width="0.85"/>
+<path d="M65 249.17197 C163.04 249.17197 194.96 196.29936 293 196.29936 L293 226.98726 C194.96 226.98726 163.04 279.85987 65 279.85987 Z" fill="#DE6842" fill-opacity="0.54" stroke="#faf9f4" stroke-width="0.85"/>
+<path d="M65 279.85987 C163.04 279.85987 194.96 297.02548 293 297.02548 L293 311.31847 C194.96 311.31847 163.04 294.15287 65 294.15287 Z" fill="#DE6842" fill-opacity="0.54" stroke="#faf9f4" stroke-width="0.85"/>
+<path d="M65 294.15287 C163.04 294.15287 194.96 430.23567 293 430.23567 L293 440.18471 C194.96 440.18471 163.04 304.10191 65 304.10191 Z" fill="#DE6842" fill-opacity="0.54" stroke="#faf9f4" stroke-width="0.85"/>
+<path d="M65 332.10191 C163.04 332.10191 194.96 98.30573 293 98.30573 L293 125.14013 C194.96 125.14013 163.04 358.93631 65 358.93631 Z" fill="#AF7720" fill-opacity="0.54" stroke="#faf9f4" stroke-width="0.85"/>
+<path d="M65 358.93631 C163.04 358.93631 194.96 365.45223 293 365.45223 L293 390.88535 C194.96 390.88535 163.04 384.36943 65 384.36943 Z" fill="#AF7720" fill-opacity="0.54" stroke="#faf9f4" stroke-width="0.85"/>
+<path d="M65 412.36943 C163.04 412.36943 194.96 125.14013 293 125.14013 L293 132.84713 C194.96 132.84713 163.04 420.07643 65 420.07643 Z" fill="#805DA3" fill-opacity="0.54" stroke="#faf9f4" stroke-width="0.85"/>
+<path d="M65 420.07643 C163.04 420.07643 194.96 311.31847 293 311.31847 L293 313.91083 C194.96 313.91083 163.04 422.66879 65 422.66879 Z" fill="#805DA3" fill-opacity="0.54" stroke="#faf9f4" stroke-width="0.85"/>
+<path d="M65 422.66879 C163.04 422.66879 194.96 390.88535 293 390.88535 L293 397.5414 C194.96 397.5414 163.04 429.32484 65 429.32484 Z" fill="#805DA3" fill-opacity="0.54" stroke="#faf9f4" stroke-width="0.85"/>
+<path d="M65 429.32484 C163.04 429.32484 194.96 440.18471 293 440.18471 L293 452.93631 C194.96 452.93631 163.04 442.07643 65 442.07643 Z" fill="#805DA3" fill-opacity="0.54" stroke="#faf9f4" stroke-width="0.85"/>
+<path d="M65 470.07643 C163.04 470.07643 194.96 226.98726 293 226.98726 L293 231.96178 C194.96 231.96178 163.04 475.05096 65 475.05096 Z" fill="#60883F" fill-opacity="0.54" stroke="#faf9f4" stroke-width="0.85"/>
+<path d="M65 475.05096 C163.04 475.05096 194.96 313.91083 293 313.91083 L293 319.79618 C194.96 319.79618 163.04 480.93631 65 480.93631 Z" fill="#60883F" fill-opacity="0.54" stroke="#faf9f4" stroke-width="0.85"/>
+<path d="M65 480.93631 C163.04 480.93631 194.96 452.93631 293 452.93631 L293 459.03185 C194.96 459.03185 163.04 487.03185 65 487.03185 Z" fill="#60883F" fill-opacity="0.54" stroke="#faf9f4" stroke-width="0.85"/>
+<path d="M65 487.03185 C163.04 487.03185 194.96 487.03185 293 487.03185 L293 496 C194.96 496 163.04 496 65 496 Z" fill="#60883F" fill-opacity="0.54" stroke="#faf9f4" stroke-width="0.85"/>
+<rect x="58" y="48" width="7" height="70.97452" fill="#0B7168"/>
+<text x="49" y="81.48726" text-anchor="end" font-size="14" fill="#172f2c" font-weight="700">晴川</text>
+<text x="49" y="96.48726" text-anchor="end" font-size="12" fill="#526663" font-weight="400">1,013</text>
+<rect x="58" y="146.97452" width="7" height="67.75159" fill="#4468BF"/>
+<text x="49" y="178.85032" text-anchor="end" font-size="14" fill="#172f2c" font-weight="700">海棠</text>
+<text x="49" y="193.85032" text-anchor="end" font-size="12" fill="#526663" font-weight="400">967</text>
+<rect x="58" y="242.72611" width="7" height="61.3758" fill="#DE6842"/>
+<text x="49" y="271.41401" text-anchor="end" font-size="14" fill="#172f2c" font-weight="700">白榆</text>
+<text x="49" y="286.41401" text-anchor="end" font-size="12" fill="#526663" font-weight="400">876</text>
+<rect x="58" y="332.10191" width="7" height="52.26752" fill="#AF7720"/>
+<text x="49" y="356.23567" text-anchor="end" font-size="14" fill="#172f2c" font-weight="700">风亭</text>
+<text x="49" y="371.23567" text-anchor="end" font-size="12" fill="#526663" font-weight="400">746</text>
+<rect x="58" y="412.36943" width="7" height="29.70701" fill="#805DA3"/>
+<text x="49" y="425.22293" text-anchor="end" font-size="14" fill="#172f2c" font-weight="700">松涧</text>
+<text x="49" y="440.22293" text-anchor="end" font-size="12" fill="#526663" font-weight="400">424</text>
+<rect x="58" y="470.07643" width="7" height="25.92357" fill="#60883F"/>
+<text x="49" y="481.03822" text-anchor="end" font-size="14" fill="#172f2c" font-weight="700">云汀</text>
+<text x="49" y="496.03822" text-anchor="end" font-size="12" fill="#526663" font-weight="400">370</text>
+<rect x="293" y="48" width="7" height="84.84713" fill="#0B7168"/>
+<text x="309" y="88.42357" text-anchor="start" font-size="14" fill="#172f2c" font-weight="700">晴川</text>
+<text x="309" y="103.42357" text-anchor="start" font-size="12" fill="#526663" font-weight="400">1,211</text>
+<rect x="293" y="160.84713" width="7" height="71.11465" fill="#DE6842"/>
+<text x="309" y="194.40446" text-anchor="start" font-size="14" fill="#172f2c" font-weight="700">白榆</text>
+<text x="309" y="209.40446" text-anchor="start" font-size="12" fill="#526663" font-weight="400">1,015</text>
+<rect x="293" y="259.96178" width="7" height="59.83439" fill="#4468BF"/>
+<text x="309" y="287.87898" text-anchor="start" font-size="14" fill="#172f2c" font-weight="700">海棠</text>
+<text x="309" y="302.87898" text-anchor="start" font-size="12" fill="#526663" font-weight="400">854</text>
+<rect x="293" y="347.79618" width="7" height="49.74522" fill="#AF7720"/>
+<text x="309" y="370.66879" text-anchor="start" font-size="14" fill="#172f2c" font-weight="700">风亭</text>
+<text x="309" y="385.66879" text-anchor="start" font-size="12" fill="#526663" font-weight="400">710</text>
+<rect x="293" y="425.5414" width="7" height="33.49045" fill="#805DA3"/>
+<text x="309" y="440.28662" text-anchor="start" font-size="14" fill="#172f2c" font-weight="700">松涧</text>
+<text x="309" y="455.28662" text-anchor="start" font-size="12" fill="#526663" font-weight="400">478</text>
+<rect x="293" y="487.03185" width="7" height="8.96815" fill="#60883F"/>
+<text x="309" y="489.51592" text-anchor="start" font-size="14" fill="#172f2c" font-weight="700">云汀</text>
+<text x="309" y="504.51592" text-anchor="start" font-size="12" fill="#526663" font-weight="400">128</text>
+</svg>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; connect-src 'none'; object-src 'none'; base-uri 'none'; style-src 'self' file:">
+<title>书还到了哪里？ — 栖桥图书馆</title>
+<link rel="stylesheet" href="desk.css">
+<script defer src="desk-data.js"></script>
+<script defer src="circulation.js"></script>
+<script defer src="page.js"></script>
+</head>
+<body>
+<header class="mast">
+  <div class="mark"><svg viewBox="0 0 45 34" width="39" height="31" aria-hidden="true"><path fill="#0b7168" d="M0 5Q11 2 21 11V34Q11 26 0 28Z"/><path fill="#0b7168" d="M45 5Q34 2 24 11V34Q34 26 45 28Z"/><path fill="#c95834" d="M11 0Q17 0 22.5 5Q28 0 34 0L34 3Q27 4 22.5 9Q17 4 11 3Z"/></svg>栖桥图书馆</div>
+  <div class="edition"><span>流通月报</span><span class="eng">CIRCULATION</span><span id="period">2026.10</span></div>
+</header>
+<main>
+  <section class="lead" aria-labelledby="heading">
+    <div><h1 id="heading">书还到了哪里？</h1>
+      <p id="intro"></p>
+    </div>
+    <div class="switches">
+      <div role="group" aria-label="统计月" id="month"><button data-value="09" aria-pressed="false">9 月</button><button data-value="10" aria-pressed="true">10 月</button></div>
+      <div role="group" aria-label="归还范围" id="range"><button data-value="other" aria-pressed="true">只看跨馆</button><button data-value="all" aria-pressed="false">全部</button></div>
+    </div>
+  </section>
+  <figure>
+    <figcaption class="row">
+      <span><b id="total"></b> <span id="type"></span></span>
+      <span class="hint"><span>颜色对应借出馆</span><span>带宽代表册数</span></span>
+    </figcaption>
+    <svg id="flow" role="group" aria-label="借还流向图。选择馆名或色带查看数量。下方有等价明细表。"></svg>
+    <div class="focusbar">
+      <span class="label" id="freeze">全馆</span>
+      <div id="detail" aria-live="polite" aria-atomic="true"></div>
+      <button type="button" id="clear" disabled>清除选择</button>
+    </div>
+    <div class="legend"><p>选馆名或色带可固定查看，按 Esc 取消。</p><p id="exclude"></p></div>
+  </figure>
+  <details id="more">
+    <summary>查看借还明细表 <span aria-hidden="true"></span></summary>
+    <p id="caption">顺着行看借出，顺着列看归还。数字可选，短横线代表零册。</p>
+    <div class="sheet"><table aria-describedby="caption" id="matrix"></table></div>
+  </details>
+</main>
+<footer><span>栖桥图书馆 · 六馆通借通还</span><span>虚构月报，数据仅供演示</span></footer>
+</body>
+</html>
